@@ -6,7 +6,7 @@ Member of the **BDSC Lab**, advised by Prof. Philip S. Yu.
 
 ### Research Projects
 
-- **Agent Memory:** [ClimbMem](https://github.com/Xinshuo-Wang/ClimbMem) — *Code coming soon.*
+- **Agent Memory:** [AAAA](https://github.com/Xinshuo-Wang/AAAA) — *Code coming soon.*
 - **Compositional Zero-Shot Learning (CZSL):** [SN-CSDN](https://github.com/Xinshuo-Wang/sn-csdn) · [HDA](https://github.com/Xinshuo-Wang/HDA)
 
 ### Coursework
